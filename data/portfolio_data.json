@@ -1,0 +1,180 @@
+[
+    {
+        "id": "about_intro",
+        "text": "Shane Sebastian is an aspiring software developer.",
+        "metadata": { "type": "about", "tags": ["intro"] }
+    },
+    {
+        "id": "about_name",
+        "text": "The portfolio is about Shane Sebastian.",
+        "metadata": { "type": "about", "tags": ["name"] }
+    },
+    {
+        "id": "about_location",
+        "text": "Shane studied in Kerala (Kottayam).",
+        "metadata": { "type": "about", "tags": ["location", "kerala", "kottayam"] }
+    },
+    {
+        "id": "education_college",
+        "text": "Shane studied at Saintgits College of Engineering, Kottayam, Kerala.",
+        "metadata": { "type": "education", "tags": ["college"] }
+    },
+    {
+        "id": "education_college_location",
+        "text": "Saintgits College of Engineering is located in Kottayam, Kerala.",
+        "metadata": { "type": "education", "tags": ["college", "location"] }
+    },
+    {
+        "id": "education_degree_cse",
+        "text": "Shane Sebastian earned a Bachelor's degree in Computer Science and Engineering from Saintgits College of Engineering in Kottayam, Kerala.",
+        "metadata": { "type": "about", "tags": ["education", "degree", "cse", "saintgits"] }
+    },
+    {
+        "id": "skills_overview",
+        "text": "Shane is skilled in Python, FastAPI, PostgreSQL, MySQL, HTML, CSS, and JavaScript.",
+        "metadata": {
+            "type": "skills",
+            "tags": ["overview"],
+            "skills": ["Python", "FastAPI", "PostgreSQL", "MySQL", "HTML", "CSS", "JavaScript"]
+        }
+    },
+    {
+        "id": "skills_datastack",
+        "text": "Shane has worked with data tools and platforms such as Data Factory and Databricks during an internship project.",
+        "metadata": {
+            "type": "skills",
+            "tags": ["data", "platforms"],
+            "skills": ["Data Factory", "Databricks"]
+        }
+    },
+    {
+        "id": "skills_backend",
+        "text": "Shane is familiar with Python, FastAPI, PostgreSQL, and MySQL.",
+        "metadata": {
+            "type": "skills",
+            "tags": ["backend"],
+            "skills": ["Python", "FastAPI", "PostgreSQL", "MySQL"]
+        }
+    },
+    {
+        "id": "skills_frontend",
+        "text": "Shane is familiar with HTML, CSS, and JavaScript.",
+        "metadata": {
+            "type": "skills",
+            "tags": ["frontend"],
+            "skills": ["HTML", "CSS", "JavaScript"]
+        }
+    },
+    {
+        "id": "experience_summary",
+        "text": "Shane has worked on 2 internships.",
+        "metadata": { "type": "experience", "tags": ["summary"] }
+    },
+    {
+        "id": "experience_internships_list",
+        "text": "Shane has internship experience in Big Data and Web Development roles.",
+        "metadata": { "type": "experience", "tags": ["summary", "internships"] }
+    },
+    {
+        "id": "experience_perseverance_role",
+        "text": "Shane worked as a Big Data Intern at Perseverance Technologies.",
+        "metadata": { "type": "experience", "tags": ["internship", "perseverance-technologies"] }
+    },
+    {
+        "id": "experience_perseverance_project",
+        "text": "During the Perseverance Technologies internship, Shane developed an AI-driven Sentiment Analysis Application.",
+        "metadata": { "type": "experience", "tags": ["perseverance-technologies", "ai", "sentiment-analysis"] }
+    },
+    {
+        "id": "experience_perseverance_work",
+        "text": "At Perseverance Technologies, Shane used Python, FastAPI, PostgreSQL, Data Factory, and Databricks to develop an AI-driven Sentiment Analysis Application.",
+        "metadata": {
+            "type": "experience",
+            "tags": ["internship", "perseverance-technologies", "ai", "sentiment-analysis"],
+            "skills": ["Python", "FastAPI", "PostgreSQL", "Data Factory", "Databricks"]
+        }
+    },
+    {
+        "id": "experience_technest_role",
+        "text": "Shane worked as a Web Developer Intern at TechNest Intern.",
+        "metadata": { "type": "experience", "tags": ["internship", "technest-intern"] }
+    },
+    {
+        "id": "experience_technest_focus",
+        "text": "During the TechNest Intern internship, Shane focused on building web applications.",
+        "metadata": { "type": "experience", "tags": ["technest-intern", "web-development"] }
+    },
+    {
+        "id": "experience_technest_work",
+        "text": "At TechNest Intern, Shane developed web applications using React, Express, HTML, CSS, and JavaScript.",
+        "metadata": {
+            "type": "experience",
+            "tags": ["internship", "technest-intern", "web-development"],
+            "skills": ["React", "Express", "HTML", "CSS", "JavaScript"]
+        }
+    },
+    {
+        "id": "experience_technest_mern",
+        "text": "As a Web Developer Intern at TechNest Intern, Shane focused on full-stack web development using the MERN stack (MongoDB, Express, React, Node.js).",
+        "metadata": {
+            "type": "experience",
+            "tags": ["internship", "technest-intern", "mern", "full-stack"],
+            "skills": ["MongoDB", "Express", "React", "Node.js"]
+        }
+    },
+    {
+        "id": "project_pixelledger_summary",
+        "text": "PixelLedger is a decentralized zero watermarking algorithm that implements blockchain for added security.",
+        "metadata": { "type": "projects", "tags": ["pixelledger", "blockchain", "security"] }
+    },
+    {
+        "id": "project_pixelledger_what_is",
+        "text": "PixelLedger: a decentralized zero watermarking algorithm that implements blockchain for added security.",
+        "metadata": { "type": "projects", "tags": ["pixelledger", "definition"] }
+    },
+    {
+        "id": "project_pixelledger_security",
+        "text": "PixelLedger implements blockchain to add security to the watermarking approach.",
+        "metadata": { "type": "projects", "tags": ["pixelledger", "blockchain", "security"] }
+    },
+    {
+        "id": "project_pixelledger_owner",
+        "text": "Shane has worked on PixelLedger.",
+        "metadata": { "type": "projects", "tags": ["pixelledger"] }
+    },
+    {
+        "id": "project_careersphere_summary",
+        "text": "CareerSphere is an AI-driven resume builder that builds a resume for you, grades it, and suggests improvements including skills and certifications to strengthen the resume.",
+        "metadata": { "type": "projects", "tags": ["careersphere", "ai", "resume"] }
+    },
+    {
+        "id": "project_careersphere_what_is",
+        "text": "CareerSphere: an AI-driven resume builder that can generate a resume, grade it, and recommend targeted improvements.",
+        "metadata": { "type": "projects", "tags": ["careersphere", "definition"] }
+    },
+    {
+        "id": "project_careersphere_grading",
+        "text": "CareerSphere can grade a resume as part of its workflow.",
+        "metadata": { "type": "projects", "tags": ["careersphere", "grading"] }
+    },
+    {
+        "id": "project_careersphere_features",
+        "text": "CareerSphere suggests skills and certifications that can help improve a resume, alongside actionable edits to strengthen the overall profile.",
+        "metadata": { "type": "projects", "tags": ["careersphere", "ai", "resume"] }
+    },
+    {
+        "id": "contact_email",
+        "text": "Shane's email is shanejacob2312@gmail.com.",
+        "metadata": { "type": "contact", "tags": ["email"] }
+    },
+    {
+        "id": "contact_github",
+        "text": "Shane's GitHub profile is https://github.com/shanejacob2312",
+        "metadata": { "type": "contact", "tags": ["github"] }
+    },
+    {
+        "id": "contact_linkedin",
+        "text": "Shane's LinkedIn profile is https://www.linkedin.com/in/shane-jacob-sebastian",
+        "metadata": { "type": "contact", "tags": ["linkedin"] }
+    }
+]
